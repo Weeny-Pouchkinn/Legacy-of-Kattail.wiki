@@ -15,7 +15,8 @@ Add a block for the name of your wonder modifiers, formatted like so:
 etc...
 ```
 For the [WONDER ID], just see what the ID of the latest block is and add 1.
-Example: the Katown Pyramid
+
+Example: the Katown Pyramid as shown above:
 ```
 max_planning = wonder_1_modifier_0
 army_org_regain = wonder_1_modifier_1
