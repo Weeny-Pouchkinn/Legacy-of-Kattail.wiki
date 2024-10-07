@@ -1,8 +1,10 @@
+## Description
+
 Wonders are state-bound "features" that provide a buff to the nation controlling them, alongside a little bit of lore. Their effects are doubled if the state is the owner's capital, and halved if it is not a core.
 
 ![](https://gigastructural-engineering-lore.wdfiles.com/local--files/start/pyramid.png)
 
-## ADDING YOUR OWN WONDER
+## Adding your own Wonder
 
 They're a *tad* tricky as they're coded to be dynamic. The way it works is that the actual *values* of the wonder's modifiers are stored in the state itself! This means they can be easily altered by script. What wonder a state has is simply determined by the "wonder" variable, with 0 having no Wonder and each wonder having an unique ID. For example, the Katown Pyramid has the ID of 1.
 
