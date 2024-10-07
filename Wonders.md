@@ -52,7 +52,11 @@ Example: the Katown Pyramid, which is in state 509:
 
 3/ **Define loc and GFX**
 Then its just a matter of defining the picture. Go to `interface/wonder_icon.gfx` and add the proper entry with the icon for your wonder.
-For the loc, go to `localisation/english/wonders_l_english.yml` and add a line for `var_wonder.[WONDER ID]` and a line for `var_wonder_desc.[WONDER ID]`
+For the loc, go to `localisation/english/wonders_l_english.yml` and add a line for `var_wonder.[WONDER ID]` and a line for `var_wonder_desc.[WONDER ID]` Example:
+```
+var_wonder.1: "Grand Katown Pyramid"
+var_wonder_desc.1:0 "Max Planning: [?THIS.wonder_1_modifier_0|%+1=]\nDivision Recovery Rate: [?THIS.wonder_1_modifier_1|%+1=]\nDivision Organization: [?THIS.wonder_1_modifier_2|%+1=]\nCompliance Growth: [?THIS.wonder_1_modifier_3|%+1=]\n§LThe heart of the former Katzenartig Imperium, the Katown Pyramid is a gargantuan mile-tall fortified complex housing countless administrative and military command centers, intended to centralize the governance of the Katzen state.§!"
+ ```
 
 And there you go! The modifiers will automatically be doubled or halved based on if the state is a capital or non-core.
 
