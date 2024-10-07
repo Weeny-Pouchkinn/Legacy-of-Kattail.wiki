@@ -1,6 +1,6 @@
 ### **1/ Install Github Desktop**
 
-You will need it to be able to manage your pushes and commits. The link can be found [here](https://desktop.github.com/download/).
+You will need it to be able to manage your pushes and commits. The download can be found [here](https://desktop.github.com/download/).
 
 
 ### **2/ Create an empty mod**
