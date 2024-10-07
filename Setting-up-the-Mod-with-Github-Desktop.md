@@ -14,7 +14,7 @@ Then navigate to `Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-
 ### **3/ Clone the Repository**
 
 Open Github Desktop, go to "File" (top left) then "Clone Repository" and select `Weeny-Pouchkinn/Legacy-of-Kattail`.
-In the "Local Path", input `\Documents\Paradox Interactive\Stellaris\mod\Legacy-of-Kattail`, then click "Clone".
+In the "Local Path", input `\Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-Kattail`, then click "Clone".
 This will clone the repository into your mod folder.
 
 
