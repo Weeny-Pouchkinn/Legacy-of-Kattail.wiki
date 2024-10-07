@@ -4,6 +4,7 @@ You will need it to be able to manage your pushes and commits. The link can be f
 2/ **Create an empty mod**
 Go to the Paradox Launcher and create an empty mod like so.
 ![](https://gigastructural-engineering-lore.wdfiles.com/local--files/start/modmaking.PNG)
+
 Then navigate to `Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-Kattail` (the newly created folder) and delete the "descriptor" file in it. So now you have an empty folder.
 
 3/ **Clone the Repository**
