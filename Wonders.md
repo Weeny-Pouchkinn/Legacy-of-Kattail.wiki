@@ -15,6 +15,13 @@ Add a block for the name of your wonder modifiers, formatted like so:
 etc...
 ```
 For the [WONDER ID], just see what the ID of the latest block is and add 1.
+Example: the Katown Pyramid
+```
+max_planning = wonder_1_modifier_0
+army_org_regain = wonder_1_modifier_1
+army_org_factor = wonder_1_modifier_2
+compliance_growth = wonder_1_modifier_3
+```
 
 2/ **Define your wonder's values**
 Head to `on_actions/LOK_on_actions` and find Line 87. This is where we define the actual *values* of those modifiers.
@@ -28,6 +35,19 @@ Add a block of modifiers formatted like so:
 }
 ```
 So you have *as many add_to_arrays* as there are modifiers for your wonder
+
+Example: the Katown Pyramid, which is in state 509:
+```
+509 = {
+	set_variable = { wonder = 1 }
+
+	#We store the modifier values in an array
+	add_to_array = { array = wonder_modifiers_values value = 0.15 }
+	add_to_array = { array = wonder_modifiers_values value = 0.10 }
+	add_to_array = { array = wonder_modifiers_values value = 0.10 }
+	add_to_array = { array = wonder_modifiers_values value = 0.10 }
+}
+```
 
 3/ **Define loc and GFX**
 Then its just a matter of defining the picture. Go to `interface/wonder_icon.gfx` and add the proper entry with the icon for your wonder.
