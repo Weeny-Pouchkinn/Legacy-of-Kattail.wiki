@@ -34,7 +34,7 @@ Select the "Elowiny" branch, then click "New branch" and create your branch base
 
 ### **6/ Pushing to your branch**
 
-Whenever you edit files, simply go to Github Desktop, fill in the "Summary" block at the bottom left, click "Commit to [your branch name]", and then click "Push origin" at the top right. This will commit the changes.
+Whenever you edit files, simply go to Github Desktop, fill in the "Summary" block at the bottom left, click "Commit to [your branch name]", and then click "Push origin" at the top right. This will commit the changes. Do this regularly to avoid losing work!
 
 
 ### **7/ Merging** 
