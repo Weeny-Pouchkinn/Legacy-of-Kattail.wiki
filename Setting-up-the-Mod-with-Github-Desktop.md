@@ -14,15 +14,15 @@ Then navigate to `Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-
 ### **3/ Clone the Repository**
 
 Open Github Desktop, go to "File" (top left) then "Clone Repository" and select `Weeny-Pouchkinn/Legacy-of-Kattail`.
-In the "Local Path", input `\Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-Kattail`, then click "Clone".
+In the "Local Path", input `[path to your documents folder]\Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-Kattail`, then click "Clone".
 This will clone the repository into your mod folder.
 
 
 ### **4/ Setting up the Descriptor**
 
-Go to `\Documents\Paradox Interactive\Stellaris\mod\Legacy-of-Kattail` and open the `descriptor.mod` file.
+Go to `Documents\Paradox Interactive\Stellaris\mod\Legacy-of-Kattail` and open the `descriptor.mod` file.
 Copy EVERY line that starts with `replace_path`.
-Go to `\Documents\Paradox Interactive\Stellaris\mod`, find the `Legacy-of-Kattail.mod` file.
+Go to `Documents\Paradox Interactive\Stellaris\mod`, find the `Legacy-of-Kattail.mod` file.
 Paste all the `replace_path` lines into it. It can be anywhere just make sure they're all in new lines.
 
 
