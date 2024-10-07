@@ -1,8 +1,10 @@
 Wonders are state-bound "features" that provide a buff to the nation controlling them, alongside a little bit of lore. Their effects are doubled if the state is the owner's capital, and halved if it is not a core.
 
+![](https://gigastructural-engineering-lore.wdfiles.com/local--files/start/pyramid.png)
+
 **ADDING YOUR OWN WONDER**
 
-They're a *tad* tricky as they're coded to be dynamic. The way it works is that the actual *values* of the wonder's modifiers are stored in the state itself! This means they can be easily altered by script.
+They're a *tad* tricky as they're coded to be dynamic. The way it works is that the actual *values* of the wonder's modifiers are stored in the state itself! This means they can be easily altered by script. What wonder a state has is simply determined by the "wonder" variable, with 0 having no Wonder and each wonder having an unique ID. For example, the Katown Pyramid has the ID of 1.
 
 1/ **Define your wonder's modifiers**
 Head to `dynamic_modifiers/LOK_dynamic_modifiers` and find the `lok_wonder_modifier` entry.
@@ -32,3 +34,5 @@ Then its just a matter of defining the picture. Go to `interface/wonder_icon.gfx
 For the loc, go to `localisation/english/wonders_l_english.yml` and add a line for `var_wonder.[WONDER ID]` and a line for `var_wonder_desc.[WONDER ID]`
 
 And there you go! The modifiers will automatically be doubled or halved based on if the state is a capital or non-core.
+
+You can then check for the wonder variable in other scopes if you want the presence of a wonder to affect things. For example, the Katown Pyramid (ID = 1) makes its state immune to nukes, so the script that processes nuke devastation will do nothing if the affected state has the "wonder" variable set to 1.
