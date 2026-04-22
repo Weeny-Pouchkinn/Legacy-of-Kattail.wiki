@@ -1,14 +1,16 @@
 So you want to design a focus tree for Legacy of Kattail? The following guide will explain our design philosophy, implementation methods, and general tips. Some of these are Elowiny's subjective opinion and will be marked as such. You do not have to follow everything to the letter.
 
+# Design
+## Design Philosophy
+## Tips
+
 # Implementation
+## Implementing it yourself
 If you know how to mod HOI4, great! You can handle implementing your tree yourself.
 
+## Getting it implemented
 If you do not, you will have to rely on Elowiny or another dev to handle it.
 
 As I simply do not have the time to make every focus tree "manually", I employ Github Copilot to streamline implementation of focus tree skeletons. This includes focus placement, loc key definition, basic effects such as ideas, dynamic modifiers, tech bonuses, building slots, and events, before going over each focus and adding more complex effects myself. The implementation of these basic effects, once they are designed, is what I'd call "mindless grunt work" (mostly a lot of copy-pasting and tweaking values...), as such I deem it an acceptable use case for artificial intelligence to avoid burning out with repetitive tasks.
 
 However, to avoid "slop" and retain creativity, I wish for the AI to strictly remain an IMPLEMENTATION TOOL. It will NOT be tasked with any "designing" work beyond generating placeholder localisation. As such, if you are designing a tree, you should define each and every focus individually, explaining their effects, prerequisites and position relative to one another (with a diagram of the whole tree with focus names, if possible). This can then be given to Github Copilot, which will, as stated, handle basic implementation.
-
-# Design Philosophy
-
-# Tips
