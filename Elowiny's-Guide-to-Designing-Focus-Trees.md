@@ -5,7 +5,6 @@ So you want to design a focus tree for Legacy of Kattail? The following guide wi
 In terms of design philosophy, we aim to be similar to Equestria at War: light railroading through focuses, but no strict restrictions like TNO or TFR.
 
 Define "steps" for each paths, and the goals that you aim to accomplish in each step. For example...
-
 Kusnurk's democratic path:
 - Step 1 is stabilizing the country, the goal is to fix the political debuffs
 - Step 2 is securing the neighbors, the goal is to conquer the neighbors
@@ -19,7 +18,9 @@ For the Imperial Regency:
 
 
 ## Tips
-- Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground
+- Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground.
+
+- Focus Depletion: Ideally, the player should never run out of focuses to do until the end of the path. As such, after defining the planned length for your tree and all its steps, define how many focuses you're going to need. If you want five years, you'll need about 60 35-days focuses. But parts of that will also be taken up by the army and economy trees, if they are separate, so those can provide focuses to be done in "downtime" or while the player accomplishes the prereqs to unlocking the next step of their path.
 
 - Path Count : It is better to have few, well-made paths than many less interesting paths. At first, try to have ONE or TWO full paths for your nation. Do not go overboard! Scope creep kills projects! (speaking from experience...)
 
