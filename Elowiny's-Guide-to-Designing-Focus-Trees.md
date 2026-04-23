@@ -2,7 +2,11 @@ So you want to design a focus tree for Legacy of Kattail? The following guide wi
 
 # Design
 ## Design Philosophy
+In terms of design philosophy, we aim to be similar to Equestria at War: light railroading through focuses, but no strict restrictions like TNO or TFR.
+
+
 ## Tips
+Alternate between 35 and 70 days focuses. 35 day focuses for most of them, 70 day focuses for big projects or important endeavors. For VERY important things, 105 days (3 month) focuses can be considered, but this should be reserved for great occasions!
 
 # Implementation
 ## Implementing it yourself
