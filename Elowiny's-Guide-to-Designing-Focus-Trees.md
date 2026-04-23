@@ -4,7 +4,8 @@ So you want to design a focus tree for Legacy of Kattail? The following guide wi
 ## Design Philosophy
 In terms of design philosophy, we aim to be similar to Equestria at War: light railroading through focuses, but no strict restrictions like TNO or TFR.
 
-Define "steps" for each paths, and the goals that you aim to accomplish in each step. For example...
+### Path Steps
+Define "steps" for each path, and the goals that you aim to accomplish in each step. For example...
 Kusnurk's democratic path:
 - Step 1 is stabilizing the country, the goal is to fix the political debuffs
 - Step 2 is securing the neighbors, the goal is to conquer the neighbors
@@ -16,6 +17,12 @@ For the Imperial Regency:
 - Step 3 is war with the South, with attacking Purrlin and Catburg.
 - The tree splits at Step 4. It either becomes "Seizing Katown quickly" or "stabilizing the situation"
 
+### Story
+Remember that we are biased! We care about our nations and Flusion. But, unlike many mods, we don't really have a "hook", as the setting is completely original. For Equestria at War, that hook is MLP. For Alt-History mods, the "hook" is, well, the real world re-imagined differently. So, ask yourself, why would a player with little to no prior knowledge of the setting care about your nation?
+
+That is why you need to give them a reason to care. For each path, try to have some sort of narration going on. Maybe have an event chain describing the life of a random citizen under your nation and show how the player's choices affect their lives. Or have something thematic: the Imperial Regency, for exemple, tries to tell the story of the Herald slowly going insane as he sinks into his delusions of the Kaiser returning. Roqualia may show how hatred for an invader may turn you into that exact invader. Takicardie shows that happens when a deranged individual gets ultimate power, and so on.
+
+It doesn't have to be very deep, but it just needs to be there. Paths that are just "conquer neighbor, make factories, conquer neighbor, make formable" are pretty boring. Think of what the player will remember of your path after they're done playing. What moments, what events, what accomplishments will stick with them? 
 
 ## Tips
 - Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground.
