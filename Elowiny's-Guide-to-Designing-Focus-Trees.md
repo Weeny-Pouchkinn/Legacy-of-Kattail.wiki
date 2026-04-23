@@ -4,12 +4,10 @@ So you want to design a focus tree for Legacy of Kattail? The following guide wi
 ## Design Philosophy
 In terms of design philosophy, we aim to be similar to Equestria at War: light railroading through focuses, but no strict restrictions like TNO or TFR.
 
+Define "steps" for each paths, and the goals that you aim to accomplish in each step. For example...
 
-## Tips
-- Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground
-
-- Path Defining : Define "steps" for each paths, and the goals that you aim to accomplish in each step. For example, for Kusnurk's democratic path:
-- Step 1 is stabilizing the country", the goal is to fix the political debuffs
+Kusnurk's democratic path:
+- Step 1 is stabilizing the country, the goal is to fix the political debuffs
 - Step 2 is securing the neighbors, the goal is to conquer the neighbors
 - Step 3 is forming the Flusiobalkan Federation, the goal is to, well, form the Flusiobalkan Federation, with associated mechanics.
 
@@ -19,9 +17,15 @@ For the Imperial Regency:
 - Step 3 is war with the South, with attacking Purrlin and Catburg.
 - The tree splits at Step 4. It either becomes "Seizing Katown quickly" or "stabilizing the situation"
 
+
+## Tips
+- Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground
+
 - Path Count : It is better to have few, well-made paths than many less interesting paths. At first, try to have ONE or TWO full paths for your nation. Do not go overboard! Scope creep kills projects! (speaking from experience...)
 
 - Focus Length: Alternate between 35 and 70 days focuses. 35 day focuses for most of them, 70 day focuses for big projects or important endeavors. For VERY important things, 105 days (3 month) focuses can be considered, but this should be reserved for great occasions!
+
+- Buffs and Debuffs: Try to avoid the typical setup of "the country has a ton of buffs at game start, they are gotten rid of after a few years, and then you get buffs". This is rather overdone and gives a very "linear" view of history, of things always trending towards being "better". Ideally, you should have new debuffs and problems arise as the path grows. For exemple, the Imperial Regency gets massive resistance penalties as it expands through the Herzlands. HOWEVER, the global "power level" should still globally increase, with the new buffs and expansion still kinda outpacing the added debuffs, but not necessarily by much, as to provide a satisfying experience.
 
 # Implementation
 ## Implementing it yourself
