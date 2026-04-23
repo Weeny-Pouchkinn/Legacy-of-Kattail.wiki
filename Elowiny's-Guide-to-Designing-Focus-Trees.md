@@ -10,18 +10,19 @@ Kusnurk's democratic path has the goal of uniting and coring the Flusiobalkans.
 Takicardie's path has the goal of beating Roqualia.
 
 ### Path Steps
-Define "steps" for each path, the goals that you aim to accomplish in each step, and the approximate length for them. For example...
+Define "steps" for each path, the goals that you aim to accomplish in each step, and the approximate length for them. Multiple steps can overlap. For example...
 
 Kusnurk's democratic path:
-- Step 1 is stabilizing the country, the goal is to fix the political debuffs
-- Step 2 is securing the neighbors, the goal is to conquer the neighbors
-- Step 3 is forming the Flusiobalkan Federation, the goal is to, well, form the Flusiobalkan Federation, with associated mechanics.
+- Step 1 is stabilizing the country, the goal is to fix the political debuffs. Takes 2 years or so.
+- Step 2 is securing the neighbors, the goal is to conquer the neighbors. 1 to 2 years.
+- Step 3 is forming the Flusiobalkan Federation, the goal is to, well, form the Flusiobalkan Federation, with associated mechanics. 4 to 6 years.
 
 For the Imperial Regency:
-- Step 1 is industrial expansion, with the Dreiharije. The goal is to build up industry.
-- Step 2 is war preparation, with militarization and attacking Elowia.
-- Step 3 is war with the South, with attacking Purrlin and Catburg.
-- The tree splits at Step 4. It either becomes "Seizing Katown quickly" or "stabilizing the situation"
+- Step 1 is industrial expansion, with the Dreiharije. The goal is to build up industry. 2 years or so.
+- Step 2 is war preparation, with militarization and attacking Elowia. 4 years or so.
+- Step 3 is war with the South, with attacking Purrlin and Catburg. A year.
+- The tree splits at Step 4. It either becomes "Seizing Katown quickly" or "stabilizing the situation".
+- Step 5 is uniting the Herzlands. 5 years or so.
 
 ### Path Gimmick
 It is interesting for paths and their steps to have a "gimmick" - some sort of mechanic that the path interacts with during one or all of its steps, that may determine failure or branch out into other paths. The simplest form is some value that has to be kept at a certain level, or pushed to something else. It can also be a custom set of decisions, but try not to go too crazy. For Takicardie, that is the "Painting" mechanic where factories and equipment can be "painted" out of thin air. For the Regency, that is his Sanity mechanic, or his timer to conquer Katown. For Kusnurk, that is the management of the Flusiobalkan Federation. For vanilla, that would be the USA's Senate mechanic, or Stalin's paranoia.
