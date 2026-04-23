@@ -8,7 +8,18 @@ In terms of design philosophy, we aim to be similar to Equestria at War: light r
 ## Tips
 - Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground
 
-- Path Count : It is better to have few, well-made paths than many less interesting paths. At first, try to have ONE or TWO full paths for your nation. Do not go overboard!
+- Path Defining : Define "steps" for each paths, and the goals that you aim to accomplish in each step. For example, for Kusnurk's democratic path:
+- Step 1 is stabilizing the country", the goal is to fix the political debuffs
+- Step 2 is securing the neighbors, the goal is to conquer the neighbors
+- Step 3 is forming the Flusiobalkan Federation, the goal is to, well, form the Flusiobalkan Federation, with associated mechanics.
+
+For the Imperial Regency:
+- Step 1 is industrial expansion, with the Dreiharije. The goal is to build up industry.
+- Step 2 is war preparation, with militarization and attacking Elowia.
+- Step 3 is war with the South, with attacking Purrlin and Catburg.
+- The tree splits at Step 4. It either becomes "Seizing Katown quickly" or "stabilizing the situation"
+
+- Path Count : It is better to have few, well-made paths than many less interesting paths. At first, try to have ONE or TWO full paths for your nation. Do not go overboard! Scope creep kills projects! (speaking from experience...)
 
 - Focus Length: Alternate between 35 and 70 days focuses. 35 day focuses for most of them, 70 day focuses for big projects or important endeavors. For VERY important things, 105 days (3 month) focuses can be considered, but this should be reserved for great occasions!
 
