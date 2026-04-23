@@ -10,7 +10,8 @@ Kusnurk's democratic path has the goal of uniting and coring the Flusiobalkans.
 Takicardie's path has the goal of beating Roqualia.
 
 ### Path Steps
-Define "steps" for each path, and the goals that you aim to accomplish in each step. For example...
+Define "steps" for each path, the goals that you aim to accomplish in each step, and the approximate length for them. For example...
+
 Kusnurk's democratic path:
 - Step 1 is stabilizing the country, the goal is to fix the political debuffs
 - Step 2 is securing the neighbors, the goal is to conquer the neighbors
@@ -57,6 +58,8 @@ A good story is ultimately character driven! Defining who the main characters ar
 - Whenever a path is complete, it is a good idea to provide a "final event" that gives some closure or hints at the future.
 
 - You do not need to strictly follow FSRP3. It is a good idea to take inspiration from it, but the setting is quite different, so it is fine to do things differently, especially if it translates to better gameplay.
+
+- Define whether a path should be playable by AI, or if the AI should always go down a specific path. Some complex mechanics may have to be simplified/automated for the AI. You can add simpler, less interesting paths intended exclusively for the AI to do and to spice up neighboring players' experience (eg the "submissive" paths for Czechoslovakia and Manchuria in HOI4).
 
 # Implementation
 ## Implementing it yourself
