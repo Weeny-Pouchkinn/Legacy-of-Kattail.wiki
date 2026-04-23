@@ -62,6 +62,8 @@ A good story is ultimately character driven! Defining who the main characters ar
 
 - Define whether a path should be playable by AI, or if the AI should always go down a specific path. Some complex mechanics may have to be simplified/automated for the AI. You can add simpler, less interesting paths intended exclusively for the AI to do and to spice up neighboring players' experience (eg the "submissive" paths for Czechoslovakia and Manchuria in HOI4).
 
+- Try to avoid "blobby" trees that are alwaus perfectly symmetrical. It's fine to have some of those, but it's also cool to have trees that are more asymetrical and irregular.
+
 # Implementation
 ## Implementing it yourself
 If you know how to mod HOI4, great! You can handle implementing your tree yourself.
