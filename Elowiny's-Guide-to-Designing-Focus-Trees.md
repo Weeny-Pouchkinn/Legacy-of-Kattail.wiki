@@ -6,7 +6,11 @@ In terms of design philosophy, we aim to be similar to Equestria at War: light r
 
 
 ## Tips
-Alternate between 35 and 70 days focuses. 35 day focuses for most of them, 70 day focuses for big projects or important endeavors. For VERY important things, 105 days (3 month) focuses can be considered, but this should be reserved for great occasions!
+- Tree Length : "Full" content for a country is usually defined as lasting for 10 years of in-game time, but this can be shorter or longer. At first, aiming for five years for a given path is a good middle ground
+
+- Path Count : It is better to have few, well-made paths than many less interesting paths. At first, try to have ONE or TWO full paths for your nation. Do not go overboard!
+
+- Focus Length: Alternate between 35 and 70 days focuses. 35 day focuses for most of them, 70 day focuses for big projects or important endeavors. For VERY important things, 105 days (3 month) focuses can be considered, but this should be reserved for great occasions!
 
 # Implementation
 ## Implementing it yourself
