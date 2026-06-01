@@ -52,4 +52,4 @@ Inform Elowiny (DMs or ping) when you're adding new states as to ensure there ar
 
 Make sure you are NOT subscribed to the Steam version if you're doing this, as otherwise the mod won't load!
 
-Make sure to activate debug mod by adding `-debug` to HOI4's Steam launch options.
+If you are a dev, make sure to activate debug mod by adding `-debug` to HOI4's Steam launch options.
