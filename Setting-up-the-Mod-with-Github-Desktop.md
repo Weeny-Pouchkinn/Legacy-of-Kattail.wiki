@@ -34,8 +34,7 @@ IF YOU ARE A PLAYTESTER:
 Just clone the "Legacy-of-Kattail-Main" branch.
 
 IF YOU ARE A DEV:
-Select the "Legacy-of-Kattail-Main" branch, then click "New branch" and create your branch based on the "Legacy-of-Kattail-Main" branch. Pick main if you want the most "stable" (commits will only be pushed to main if they are stable and have no map errors) and Elowiny if you want the most "recent" (recommended for now since I'm still setting up most of the groundwork!). Then switch to it.
-
+Select the "Legacy-of-Kattail-Main" branch, then click "New branch" and create your branch based on the "Legacy-of-Kattail-Main" branch.
 
 ### **6/ Pushing to your branch**
 
@@ -44,7 +43,7 @@ Whenever you edit files, simply go to Github Desktop, fill in the "Summary" bloc
 
 ### **7/ Merging** 
 
-To get the latest changes from Elowiny or main onto your branch, click the "Current branch" tab and then at the bottom, "Choose a branch to merge into [your branch name]" will let you merge any other branch into yours. You can also just ask Elowiny to handle this stuff if you don't feel like it.
+To get the latest changes from Legacy-of-Kattail-Main onto your branch, click the "Current branch" tab and then at the bottom, "Choose a branch to merge into [your branch name]" will let you merge any other branch into yours. You can also just ask Elowiny to handle this stuff if you don't feel like it.
 
 
 ### **8/ Important notes!**
