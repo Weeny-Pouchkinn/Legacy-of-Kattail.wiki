@@ -29,7 +29,12 @@ Paste all the `replace_path` lines into it. It can be anywhere just make sure th
 ### **5/ Picking the right branch**
 
 Go back to Github Desktop. In the top middle you can click on the "Current branch" block to pick the branch you'll be working on.
-Select the "Elowiny" branch, then click "New branch" and create your branch based on the "main" or "Elowiny" branch. Pick main if you want the most "stable" (commits will only be pushed to main if they are stable and have no map errors) and Elowiny if you want the most "recent" (recommended for now since I'm still setting up most of the groundwork!). Then switch to it.
+
+IF YOU ARE A PLAYTESTER:
+Just clone the "Legacy-of-Kattail-Main" branch.
+
+IF YOU ARE A DEV:
+Select the "Legacy-of-Kattail-Main" branch, then click "New branch" and create your branch based on the "Legacy-of-Kattail-Main" branch. Pick main if you want the most "stable" (commits will only be pushed to main if they are stable and have no map errors) and Elowiny if you want the most "recent" (recommended for now since I'm still setting up most of the groundwork!). Then switch to it.
 
 
 ### **6/ Pushing to your branch**
