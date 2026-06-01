@@ -22,7 +22,7 @@ This will clone the repository into your mod folder.
 
 Go to `Documents\Paradox Interactive\Hearts of Iron IV\mod\Legacy-of-Kattail` and open the `descriptor.mod` file.
 Copy EVERY line that starts with `replace_path`.
-Go to `Documents\Paradox Interactive\Stellaris\mod`, find the `Legacy-of-Kattail.mod` file.
+Go to `Documents\Paradox Interactive\Hearts of Iron IV\\mod`, find the `Legacy-of-Kattail.mod` file.
 Paste all the `replace_path` lines into it. It can be anywhere just make sure they're all in new lines.
 
 
